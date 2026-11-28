@@ -30,12 +30,12 @@ My interests include Generative AI, Large Language Models (LLMs), LLM Security, 
 
 ## Competitive Programming & Data Science Profiles
 
+- [Kaggle](https://www.kaggle.com/mariaaktermukti)
 - [Codeforces](https://codeforces.com/profile/maria_akter_mukti)
-- [CodeChef](https://www.codechef.com/users/mukti_13)
 - [LeetCode](https://leetcode.com/u/mariamukti051/)
 - [HackerRank](https://www.hackerrank.com/profile/mariamukti051)
+- [CodeChef](https://www.codechef.com/users/mukti_13)
 - [beecrowd](https://judge.beecrowd.com/en/profile/1101330)
-- [Kaggle](https://www.kaggle.com/mariaaktermukti)
 
 ---
 
